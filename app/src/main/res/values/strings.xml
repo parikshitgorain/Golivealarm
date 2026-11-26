@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">GoLive Alarm</string>
+    <string name="title_time_alarm">Time alarm</string>
+    <string name="time_alarm_hint">Pick a time. It rings every day at that time.</string>
+    <string name="alarm_on">Alarm is on</string>
+    <string name="alarm_off">Alarm is off</string>
+    <string name="alarm_set_to">Alarm set for %1$s</string>
+    <string name="alarm_not_set">No alarm time set yet</string>
+    <string name="save_alarm">Save alarm</string>
+    <string name="title_live">Live alert</string>
+    <string name="live_hint">Type a channel name or paste a link. Example: chinnzz on Kick</string>
+    <string name="platform_label">Platform</string>
+    <string name="platform_coming_soon">%1$s is coming soon. Kick works today.</string>
+    <string name="channel_label">Channel name or link</string>
+    <string name="save_channel">Save channel</string>
+    <string name="live_on">Live alert is on</string>
+    <string name="live_off">Live alert is off</string>
+    <string name="live_saved">Saved channel: %1$s</string>
+    <string name="live_none">No channel saved yet</string>
+    <string name="live_bad_name">That channel name looks wrong. Check it and try again.</string>
+    <string name="live_saved_ok">Channel saved. The app will watch it.</string>
+    <string name="title_volume">Volume</string>
+    <string name="volume_hint">How loud the alarm rings. Full volume is the loudest.</string>
+    <string name="volume_value">Volume: %1$d percent</string>
+    <string name="full_volume">Full volume</string>
+    <string name="test_ring">Test ring</string>
+    <string name="test_ring_hint">Tap to hear the alarm now. It keeps ringing until you press Stop.</string>
+    <string name="ringing">Ringing</string>
+    <string name="ringing_time">Your time alarm is ringing</string>
+    <string name="ringing_live">%1$s is live on %2$s</string>
+    <string name="ringing_test">Test ring</string>
+    <string name="stop">STOP</string>
+    <string name="stop_hint">Tap Stop to end the ringing</string>
+    <string name="status_title">Status</string>
+    <string name="status_ok">All set. Grant the permissions below so the alarm can ring on time.</string>
+    <string name="perm_exact">Exact alarm permission is missing. Tap here to allow it.</string>
+    <string name="perm_notify">Notifications permission is missing. Tap here to allow it.</string>
+    <string name="perm_battery">Battery optimisation can stop the live check. Tap here to allow the app to run in the background.</string>
+    <string name="last_checked">Last checked: %1$s</string>
+    <string name="live_now">Live now</string>
+    <string name="offline_now">Offline now</string>
+    <string name="check_error">Could not check just now. Will try again.</string>
+    <string name="channel_not_found">Channel not found. Check the name.</string>
+</resources>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.KickLiveAlarm" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <item name="colorPrimary">#1E7A34</item>
+        <item name="colorPrimaryDark">#145A26</item>
+        <item name="colorAccent">#1E7A34</item>
+    </style>
+</resources>
